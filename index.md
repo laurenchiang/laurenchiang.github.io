@@ -1,6 +1,6 @@
 ---
 layout: default
-show_downloads: false
+hide_downloads: true
 ---
 
 Text can be **bold**, _italic_, or ~~strikethrough~~.
